@@ -9,6 +9,8 @@ Plug 'sheerun/vim-polyglot'
 Plug 'janet-lang/janet.vim'
 Plug 'ollykel/v-vim'
 Plug 'lluchs/vim-wren'
+Plug 'jaawerth/fennel.vim'
+Plug 'Glench/Vim-Jinja2-Syntax'
 Plug 'Lokaltog/vim-easymotion'
 Plug 'tpope/vim-fugitive'
 Plug 'scrooloose/nerdtree', {'on': 'NERDTreeToggle'}
@@ -305,6 +307,7 @@ augroup FileTypeAssociation
   autocmd BufNewFile,BufRead *.md set filetype=markdown
   autocmd BufNewFile,BufRead *.launch set filetype=xml
   autocmd BufNewFile,BufRead *.rosinstall set filetype=yaml
+  autocmd BufNewFile,BufRead *.hancho set filetype=python
   autocmd BufNewFile,BufRead WORKSPACE,BUILD,BUILD.*,*.bzl set filetype=python
   autocmd BufNewFile,BufRead WORKSPACE,BUILD,BUILD.*,*.bzl let b:syntastic_skip_checks = 1
 "  autocmd BufNewFile,BufRead *.wren set filetype=dart
