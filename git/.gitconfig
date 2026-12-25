@@ -34,6 +34,5 @@
     whitespace-error-style = 22 reverse
 [interactive]
     diffFilter = delta --color-only
-[safe]
-	directory = /Users/bsomers/janet-lang/jpm
-	directory = /opt/homebrew/Cellar/janet/1.21.2/lib/janet/.cache/git__https___github.com_janet-lang_pkgs.git
+[init]
+    defaultBranch = main
